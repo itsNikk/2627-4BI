@@ -1,6 +1,4 @@
-import java.util.Random;
-
-public class Main {
+public class MainLezioni {
     public static void main(String[] args) {
         Batteria b1 =
                 new Batteria("NK-04h20");
@@ -19,7 +17,7 @@ public class Main {
                 System.out.print(Integer.parseInt(String.valueOf(numbers.charAt(i))));
             }
         } catch (NumberFormatException _) {
-            System.out.println("Il codice della batteria "+ b1.getCodice()+ " è errato");
+            System.out.println("Il codice della batteria " + b1.getCodice() + " è errato");
         }
 
         /*
