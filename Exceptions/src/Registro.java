@@ -1,5 +1,3 @@
-import java.awt.geom.Area;
-
 public class Registro {
 
     private final int capacity;
